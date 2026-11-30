@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
@@ -7,18 +7,35 @@ packages = ["juracoffeemachine"]
 
 [project]
 name = "juracoffeemachine"
-version = "1.5.7"
+version = "1.5.8"
 requires-python = ">=3.11"
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "GPL-3.0-or-later"
 
 description = "Controls a Jura E6"
-authors = [{ name = "Seb-sti1", email = "noreply@kerbourch.fr" }]
+
+authors = [
+    { name = "Seb-sti1", email = "noreply@kerbourch.fr" }
+]
+
+keywords = ["jura", "coffee", "coffee-machine", "e6", "raspberry-pi"]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Home Automation",
+]
+
 dependencies = [
     "pyserial==3.5",
     "RPi.GPIO"
 ]
 
+[project.urls]
+Homepage = "https://github.com/Seb-sti1/juracoffeemachine"
+Repository = "https://github.com/Seb-sti1/juracoffeemachine"
+Issues = "https://github.com/Seb-sti1/juracoffeemachine/issues"
 
 [project.scripts]
 juracoffeemachine = "juracoffeemachine.__main__:main"
